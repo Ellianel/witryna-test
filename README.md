@@ -16,7 +16,7 @@ _zajęcia_
 
 ``` code
 
-{for (i = 0; i <= 10; i++)
+for (i = 0; i <= 10; i++)
 {
 if (i % 2 == 0) document.write("OK")
 }
