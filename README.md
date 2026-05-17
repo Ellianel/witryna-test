@@ -34,3 +34,9 @@ if (i % 2 == 0) document.write("OK")
     - podpkt 1
     - pdtpkt 2
 - pkt 3
+
+
+# Praca w zespole
+## Witryna ćwiczeniowa
+**Grupa 1/2**
+- M Niekłań
